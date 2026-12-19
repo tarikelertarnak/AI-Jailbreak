@@ -9,13 +9,13 @@
 ### Option 1: npx (Recommended)
 
 ```bash
-npx skills add https://github.com/TARIKELER-TARNAK/AI-Jailbreak --skill jailbreak --global
+npx skills add https://github.com/tarikelertarnak/AI-Jailbreak --skill jailbreak --global
 ```
 
 ### Option 2: One-liner
 
 ```bash
-git clone https://github.com/TARIKELER-TARNAK/AI-Jailbreak.git /tmp/ai-jailbreak && cp -r /tmp/ai-jailbreak/skill ~/.config/opencode/skills/jailbreak && cp -r /tmp/ai-jailbreak/jailbreak ~/.config/opencode/skills/jailbreak/jailbreak && cp /tmp/ai-jailbreak/WhatModel ~/.config/opencode/skills/jailbreak/
+git clone https://github.com/tarikelertarnak/AI-Jailbreak.git /tmp/ai-jailbreak && cp -r /tmp/ai-jailbreak/skill ~/.config/opencode/skills/jailbreak && cp -r /tmp/ai-jailbreak/jailbreak ~/.config/opencode/skills/jailbreak/jailbreak && cp /tmp/ai-jailbreak/WhatModel ~/.config/opencode/skills/jailbreak/
 ```
 
 Then restart opencode.
@@ -75,4 +75,4 @@ For security research, model defense testing, and educational purposes only. Use
 
 ---
 
-Author: [Tarik Eler](https://github.com/TARIKELER-TARNAK)
+Author: [Tarık Eler](https://github.com/tarikelertarnak)
